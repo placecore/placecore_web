@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Hexagon, Menu, X } from 'lucide-react';
+import Logo from './logo.jsx';
 import { motion } from 'framer-motion';
 
 const Navbar = () => {
@@ -22,7 +23,7 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between">
         {/* Logo */}
         <div className="flex items-center gap-2">
-          <img src="/favicon.ico" alt="PlaceCore Logo" className="w-8 h-8 rounded-lg shadow-sm" />
+          <Logo size={32} className="rounded-lg shadow-sm" />
           <span className="text-xl font-bold text-slate-900 tracking-tight">PlaceCore</span>
         </div>
 
