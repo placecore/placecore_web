@@ -26,7 +26,7 @@ const BookDemo = () => {
 
     try {
       // Sending request to your backend
-      const response = await axios.post('https://placecoreweb-production.up.railway.app/api/demo/book', formData);
+      const response = await axios.post(`${import.meta.env.VITE_API_URL}/api/demo/book`, formData);
 
       if (response.data.success) {
         toast.success('🎉 Demo booked! We\'ll reach out within 24 hours.', {
