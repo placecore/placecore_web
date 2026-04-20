@@ -13,13 +13,13 @@ const Comparison = () => {
   return (
     <section className="py-24 bg-white" id="compare">
       <div className="max-w-5xl mx-auto px-6 lg:px-8">
-        
+
         <div className="text-center mb-16">
           <h2 className="text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
             The ROI Is Undeniable.
           </h2>
           <p className="text-xl text-slate-600">
-            Numbers your management will actually care about.
+            Insights your management will actually care about.
           </p>
         </div>
 
@@ -34,7 +34,7 @@ const Comparison = () => {
           {/* Rows */}
           <div className="divide-y divide-slate-100">
             {tableData.map((row, i) => (
-              <div 
+              <div
                 key={i}
                 className="grid grid-cols-3 hover:bg-slate-50 transition-colors group"
               >
