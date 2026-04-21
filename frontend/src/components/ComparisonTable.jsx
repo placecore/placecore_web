@@ -54,44 +54,58 @@ const ComparisonTable = () => {
           </p>
         </div>
 
-        <div className="overflow-hidden bg-white rounded-2xl shadow-sm border border-gray-200">
-          <div className="overflow-x-auto">
-            <table className="w-full text-left border-collapse">
-              <thead>
-                <tr className="bg-gray-50 border-b border-gray-200">
-                  <th className="p-6 text-slate-900 font-bold text-lg">Metric</th>
-                  <th className="p-6 text-slate-500 font-semibold">Without PlaceCore</th>
-                  <th className="p-6 text-blue-600 font-bold text-lg bg-blue-50/50">With PlaceCore</th>
-                  <th className="p-6 text-green-700 font-bold text-lg">Improvement</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-gray-100">
-                {stats.map((row, index) => (
-                  <tr key={index} className="hover:bg-gray-50/50 transition-colors">
-                    <td className="p-6 text-slate-900 font-medium">
-                      {row.metric}
-                    </td>
-                    <td className="p-6">
-                      <div className="flex items-center gap-2 text-slate-500">
-                        <XCircle className="w-4 h-4 text-red-400 shrink-0" />
-                        <span>{row.without}</span>
-                      </div>
-                    </td>
-                    <td className="p-6 bg-blue-50/20">
-                      <div className="flex items-center gap-2 text-blue-700 font-semibold">
-                        <CheckCircle2 className="w-5 h-5 text-blue-600 shrink-0" />
-                        <span>{row.with}</span>
-                      </div>
-                    </td>
-                    <td className="p-6">
-                      <div className="inline-flex items-center px-3 py-1 rounded-full text-sm font-bold bg-green-100 text-green-700 border border-green-200">
-                        {row.improvement}
-                      </div>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+        <div className="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
+          {/* Header - Desktop Only */}
+          <div className="hidden md:grid md:grid-cols-4 bg-gray-50 border-b border-gray-200">
+            <div className="p-6 text-slate-900 font-bold text-lg">Metric</div>
+            <div className="p-6 text-slate-500 font-semibold text-base text-center">Without PlaceCore</div>
+            <div className="p-6 text-blue-600 font-bold text-lg bg-blue-50/50 text-center border-x border-gray-200/50">With PlaceCore</div>
+            <div className="p-6 text-green-700 font-bold text-lg text-center">Improvement</div>
+          </div>
+
+          {/* Rows */}
+          <div className="divide-y divide-gray-100">
+            {stats.map((row, index) => (
+              <div key={index} className="flex flex-col md:grid md:grid-cols-4 hover:bg-gray-50/50 transition-colors">
+                {/* Metric Label - Full width on mobile, 1st col on desktop */}
+                <div className="p-4 md:p-6 text-slate-900 font-bold md:font-medium text-base md:text-lg bg-slate-50/30 md:bg-transparent border-b md:border-b-0 border-gray-100">
+                  {row.metric}
+                </div>
+
+                {/* Without PlaceCore */}
+                <div className="p-4 md:p-6 flex flex-col md:flex-row md:items-center justify-between md:justify-center gap-3 border-b md:border-b-0 border-gray-50">
+                  <span className="md:hidden text-[10px] font-bold text-slate-400 uppercase tracking-widest bg-slate-100 w-fit px-2 py-0.5 rounded">
+                    The Old Way
+                  </span>
+                  <div className="flex items-center gap-2 text-slate-500">
+                    <XCircle className="w-4 h-4 text-red-400 shrink-0" />
+                    <span className="text-sm md:text-base font-medium">{row.without}</span>
+                  </div>
+                </div>
+
+                {/* With PlaceCore */}
+                <div className="p-4 md:p-6 bg-blue-50/30 md:bg-blue-50/50 flex flex-col md:flex-row md:items-center justify-between md:justify-center gap-3 border-b md:border-b-0 border-gray-50 md:border-x border-gray-200/50 relative">
+                  {/* Highlight bar for mobile */}
+                  <div className="md:hidden absolute left-0 top-0 bottom-0 w-1 bg-blue-600 rounded-r-full"></div>
+                  
+                  <span className="md:hidden text-[10px] font-black text-blue-600 uppercase tracking-widest bg-blue-100 w-fit px-2 py-0.5 rounded">
+                    With PlaceCore
+                  </span>
+                  <div className="flex items-center gap-2 text-blue-700 font-bold">
+                    <CheckCircle2 className="w-5 h-5 text-blue-600 shrink-0" />
+                    <span className="text-base md:text-lg">{row.with}</span>
+                  </div>
+                </div>
+
+                {/* Improvement */}
+                <div className="p-4 md:p-6 flex items-center justify-between md:justify-center">
+                  <span className="md:hidden text-xs font-bold text-green-400 uppercase tracking-wider">Gain</span>
+                  <div className="inline-flex items-center px-3 py-1.5 rounded-full text-sm font-bold bg-green-100 text-green-700 border border-green-200 shadow-sm">
+                    {row.improvement}
+                  </div>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </div>

@@ -20,7 +20,7 @@ const Problem = () => {
           </div>
 
           {/* Right Static Chaos */}
-          <div className="w-full lg:w-1/2 relative h-[400px] flex items-center justify-center">
+          <div className="w-full lg:w-1/2 relative h-[300px] md:h-[400px] flex items-center justify-center scale-75 md:scale-100 origin-center md:origin-center mt-[-40px] md:mt-0">
             
             <div
               className="absolute z-10 bg-white p-4 rounded-xl shadow-lg border border-red-100 flex items-center gap-3 transform -rotate-6 -translate-x-10 -translate-y-10"

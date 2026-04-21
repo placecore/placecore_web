@@ -22,7 +22,7 @@ const Features = () => {
               whileInView={{ opacity: 1, scale: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
-              className="bg-white border border-slate-200 rounded-2xl shadow-xl p-8 mockup-shadow relative"
+              className="bg-white border border-slate-200 rounded-2xl shadow-xl p-5 sm:p-8 mockup-shadow relative"
             >
               <div className="space-y-6">
                 <div>
@@ -58,8 +58,8 @@ const Features = () => {
                   </div>
                 </div>
 
-                <div className="pt-4 border-t border-slate-100 flex justify-between items-center">
-                  <button className="bg-blue-600 text-white px-6 py-3 rounded-lg font-medium flex items-center gap-2 relative overflow-hidden group hover:bg-blue-700 transition-colors">
+                <div className="pt-4 border-t border-slate-100 flex flex-col-reverse sm:flex-row justify-between items-center gap-3 sm:gap-0">
+                  <button className="w-full sm:w-auto justify-center bg-blue-600 text-white px-6 py-3 rounded-lg font-medium flex items-center gap-2 relative overflow-hidden group hover:bg-blue-700 transition-colors">
                     Generate Shortlist <ChevronRight className="w-4 h-4" />
                   </button>
                   <div className="text-sm font-bold text-green-600 bg-green-50 px-3 py-1 rounded-full border border-green-100">
@@ -79,7 +79,7 @@ const Features = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
-              className="bg-white border border-slate-200 rounded-2xl shadow-xl p-8 mockup-shadow w-full max-w-md mx-auto"
+              className="bg-white border border-slate-200 rounded-2xl shadow-xl p-5 sm:p-8 mockup-shadow w-full max-w-md mx-auto"
             >
               <div className="flex items-center gap-4 mb-8">
                 <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center border-4 border-white shadow-sm">
@@ -137,7 +137,7 @@ const Features = () => {
               whileInView={{ opacity: 1, scale: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
-              className="bg-white border border-slate-200 rounded-2xl shadow-xl p-8 mockup-shadow relative"
+              className="bg-white border border-slate-200 rounded-2xl shadow-xl p-5 sm:p-8 mockup-shadow relative"
             >
               <div className="flex justify-between items-center mb-6">
                 <h3 className="font-bold text-lg text-slate-800 flex items-center gap-2">
