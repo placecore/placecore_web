@@ -5,9 +5,9 @@ const Testimonials = () => {
   return (
     <section className="py-24 bg-blue-50">
       <div className="max-w-5xl mx-auto px-6 lg:px-8">
-        
+
         {/* Large Quote */}
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -28,9 +28,10 @@ const Testimonials = () => {
           </div>
         </motion.div>
 
+
         {/* Two smaller quotes */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -51,7 +52,7 @@ const Testimonials = () => {
             </div>
           </motion.div>
 
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
