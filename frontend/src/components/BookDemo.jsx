@@ -68,9 +68,15 @@ const BookDemo = () => {
             viewport={{ once: true }}
             className="w-full lg:w-1/2 flex flex-col justify-center"
           >
+<<<<<<< HEAD
             <h2 className="text-4xl lg:text-5xl font-bold text-slate-900 mb-6">See PlaceCore in 10 Minutes.</h2>
             <p className="text-xl text-slate-600 mb-10 leading-relaxed max-w-lg">
               No lengthy sales calls. Just a focused, rapid demo showing how it automates your college placement workflow.
+=======
+            <h2 className="text-4xl lg:text-5xl font-bold text-slate-900 mb-6">See PlaceCore in 20 Minutes.</h2>
+            <p className="text-xl text-slate-600 mb-10 leading-relaxed max-w-lg">
+              No lengthy sales calls. Just a focused demo of exactly how it replaces your current system.
+>>>>>>> d060810140a3e97bbb2341e4ddd0a4a16820a2ab
             </p>
 
             <div className="space-y-4">
