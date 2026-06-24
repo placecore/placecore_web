@@ -13,12 +13,14 @@ const app = express();
 const corsOptions = {
   origin: [
     'http://localhost:5173',
-<<<<<<< HEAD
-    'https://placecore-web.vercel.app'
-=======
     'https://placecore-web.vercel.app',
-    'https://www.placecore.in'
->>>>>>> d060810140a3e97bbb2341e4ddd0a4a16820a2ab
+    'https://placecore.in',        // <-- add this
+    'https://www.placecore.in'     // <-- optional if you serve with www
+  ],
+  methods: ['GET', 'POST', 'PUT', 'DELETE'],
+  credentials: true,
+};
+
   ],
   methods: ['GET', 'POST', 'PUT', 'DELETE'],
   credentials: true,
