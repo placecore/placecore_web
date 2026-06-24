@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 import { motion } from 'framer-motion';
+=======
+>>>>>>> d060810140a3e97bbb2341e4ddd0a4a16820a2ab
 import { FileSpreadsheet, MessageCircle, Mail, FileText, XCircle } from 'lucide-react';
 
 const Problem = () => {
@@ -6,7 +9,11 @@ const Problem = () => {
     <section className="py-24 bg-blue-50 overflow-hidden" id="problem">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row items-center gap-16">
+<<<<<<< HEAD
 
+=======
+          
+>>>>>>> d060810140a3e97bbb2341e4ddd0a4a16820a2ab
           {/* Left Text */}
           <div className="w-full lg:w-1/2">
             <div className="inline-block bg-blue-100 text-blue-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest mb-6">
@@ -20,6 +27,7 @@ const Problem = () => {
             </p>
           </div>
 
+<<<<<<< HEAD
           {/* Right Animated Chaos */}
           <div className="w-full lg:w-1/2 relative h-[300px] md:h-[400px] flex items-center justify-center scale-75 md:scale-100 origin-center md:origin-center mt-[-40px] md:mt-0">
 
@@ -36,12 +44,20 @@ const Problem = () => {
                 damping: 12
               }}
               className="absolute z-10 bg-white p-4 rounded-xl shadow-lg border border-red-100 flex items-center gap-3 cursor-pointer"
+=======
+          {/* Right Static Chaos */}
+          <div className="w-full lg:w-1/2 relative h-[300px] md:h-[400px] flex items-center justify-center scale-75 md:scale-100 origin-center md:origin-center mt-[-40px] md:mt-0">
+            
+            <div
+              className="absolute z-10 bg-white p-4 rounded-xl shadow-lg border border-red-100 flex items-center gap-3 transform -rotate-6 -translate-x-10 -translate-y-10"
+>>>>>>> d060810140a3e97bbb2341e4ddd0a4a16820a2ab
             >
               <FileSpreadsheet className="w-8 h-8 text-green-600" />
               <div>
                 <div className="font-semibold text-slate-800 text-sm">Drive_Registration_Oct_v3_FINAL.xlsx</div>
                 <div className="text-xs text-slate-400">Modified 3 mins ago</div>
               </div>
+<<<<<<< HEAD
             </motion.div>
 
             {/* WhatsApp Chat Card */}
@@ -57,12 +73,19 @@ const Problem = () => {
                 damping: 12
               }}
               className="absolute z-20 bg-green-50 p-4 rounded-xl shadow-lg border border-green-100 flex items-start gap-3 w-64 cursor-pointer"
+=======
+            </div>
+
+            <div
+              className="absolute z-20 bg-green-50 p-4 rounded-xl shadow-lg border border-green-100 flex items-start gap-3 w-64 transform rotate-6 translate-x-10 translate-y-5"
+>>>>>>> d060810140a3e97bbb2341e4ddd0a4a16820a2ab
             >
               <MessageCircle className="w-6 h-6 text-green-600 mt-1" />
               <div>
                 <div className="font-bold text-green-800 text-sm mb-1">WhatsApp</div>
                 <div className="text-sm text-green-700">"Sir did you get my form? I submitted twice."</div>
               </div>
+<<<<<<< HEAD
             </motion.div>
 
             {/* Mail Card */}
@@ -78,12 +101,19 @@ const Problem = () => {
                 damping: 12
               }}
               className="absolute z-30 bg-white p-4 rounded-xl shadow-lg border border-slate-200 flex items-start gap-3 w-72 cursor-pointer"
+=======
+            </div>
+
+            <div
+              className="absolute z-30 bg-white p-4 rounded-xl shadow-lg border border-slate-200 flex items-start gap-3 w-72 transform -rotate-12 -translate-x-16 translate-y-16"
+>>>>>>> d060810140a3e97bbb2341e4ddd0a4a16820a2ab
             >
               <Mail className="w-6 h-6 text-red-500 mt-1" />
               <div>
                 <div className="font-bold text-slate-800 text-sm mb-1">Re: Re: Re: Placement shortlist</div>
                 <div className="text-sm text-slate-600 truncate w-48">Please find attached the updated list (again)...</div>
               </div>
+<<<<<<< HEAD
             </motion.div>
 
             {/* Google Form Card */}
@@ -99,12 +129,19 @@ const Problem = () => {
                 damping: 12
               }}
               className="absolute z-40 bg-purple-50 p-4 rounded-xl shadow-lg border border-purple-100 flex items-center gap-3 cursor-pointer"
+=======
+            </div>
+
+            <div
+              className="absolute z-40 bg-purple-50 p-4 rounded-xl shadow-lg border border-purple-100 flex items-center gap-3 transform rotate-3 translate-x-5 -translate-y-20"
+>>>>>>> d060810140a3e97bbb2341e4ddd0a4a16820a2ab
             >
               <FileText className="w-8 h-8 text-purple-600" />
               <div>
                 <div className="font-semibold text-slate-800 text-sm">Google Form - Drive 14 of 47</div>
                 <div className="text-xs text-purple-600">Accepting responses...</div>
               </div>
+<<<<<<< HEAD
             </motion.div>
 
             {/* Red X Circle Icon */}
@@ -122,6 +159,15 @@ const Problem = () => {
             >
               <XCircle className="w-20 h-20 text-red-500 bg-white rounded-full drop-shadow-2xl" />
             </motion.div>
+=======
+            </div>
+
+            <div
+              className="absolute z-10 bottom-10 right-1/4"
+            >
+              <XCircle className="w-20 h-20 text-red-500 bg-white rounded-full drop-shadow-2xl" />
+            </div>
+>>>>>>> d060810140a3e97bbb2341e4ddd0a4a16820a2ab
 
           </div>
         </div>
