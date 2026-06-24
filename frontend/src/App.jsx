@@ -7,7 +7,6 @@ import HowItWorks from './components/HowItWorks';
 import ForWhom from './components/ForWhom';
 import BookDemo from './components/BookDemo';
 import Footer from './components/Footer';
-<<<<<<< HEAD
 import { Helmet } from 'react-helmet-async';
 
 function App() {
@@ -56,12 +55,6 @@ function App() {
         </script>
       </Helmet>
 
-=======
-
-function App() {
-  return (
-    <div className="font-sans antialiased text-slate-900 bg-white selection:bg-blue-200 selection:text-blue-900 overflow-x-hidden">
->>>>>>> d060810140a3e97bbb2341e4ddd0a4a16820a2ab
       <Navbar />
       <main>
         <Hero />
@@ -71,15 +64,9 @@ function App() {
         <HowItWorks />
         <ForWhom />
         <BookDemo />
-<<<<<<< HEAD
       </main>
       <Footer />
     </div>
-=======
-      </main >
-      <Footer />
-    </div >
->>>>>>> d060810140a3e97bbb2341e4ddd0a4a16820a2ab
   );
 }
 
