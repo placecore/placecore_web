@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-inter: "Inter", sans-serif;
+  --color-primary-blue: #2563EB;
+  --color-dark-blue: #1E40AF;
+  --color-light-blue: #DBEAFE;
+  --color-lightest-blue: #EFF6FF;
+  --color-light-blue-hover: #BFDBFE;
+  --color-text-dark: #0F172A;
+  --color-text-muted: #64748B;
+  --color-border-blue: #BFDBFE;
+  
+  --shadow-blue-glow: 0 4px 30px rgba(37, 99, 235, 0.15);
+}
+
+:root {
+  background-color: #FFFFFF;
+  color: #0F172A;
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* Base custom styles for mockup containers to look good */
+.mockup-shadow {
+  box-shadow: 0 25px 50px -12px rgba(37, 99, 235, 0.15);
+}
