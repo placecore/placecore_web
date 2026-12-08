@@ -20,7 +20,6 @@ const corsOptions = {
   methods: ['GET', 'POST', 'PUT', 'DELETE'],
   credentials: true,
 };
-
   methods: ['GET', 'POST', 'PUT', 'DELETE'],
   credentials: true,
 };
