@@ -20,10 +20,7 @@ const corsOptions = {
   methods: ['GET', 'POST', 'PUT', 'DELETE'],
   credentials: true,
 };
-  methods: ['GET', 'POST', 'PUT', 'DELETE'],
-  credentials: true,
-};
-
+ 
 app.use(helmet());
 app.use(cors(corsOptions)); // Apply options here
 app.use(express.json());
